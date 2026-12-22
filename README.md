@@ -1,7 +1,7 @@
 # Lunatide
 Animation sur le cycle des marées par rapport à la position de la Lune
 
-<img src="[https://github.com/tonyo-BZH/Lunatide/blob/main/ressources/logo/logo_bandeau.png](https://github.com/tonyo-BZH/Lunatide/blob/main/ressources/logo/logo_bandeau.png)" alt="logo" width="400">  
+<img src="https://github.com/tonyo-BZH/Lunatide/blob/main/ressources/logo/logo_bandeau.png" alt="logo" width="400">  
 
 
 **Lunaison** est une application web permettant de comprendre par un animation simplifiée les cycles et phases lunaires..
@@ -9,17 +9,17 @@ Animation sur le cycle des marées par rapport à la position de la Lune
 La particularité de cette application est qu'elle fonctionne localement dans un navigateur sans installation ni compte.
 
 
-<img src="[https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/logos/icone.png](https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/logo/petit_logo.jpeg)" alt="icone" width="100">  
+<img src="https://github.com/tonyo-BZH/Lunatide/blob/main/ressources/logo/petit_logo.png" alt="icone" width="100">  
 
 ***
 
-Visitez le [WIKI]([https://github.com/tonyo-BZH/EXIFiles/wiki](https://github.com/tonyo-BZH/Lunaison/wiki)) pour plus de détails.
+Visitez le [WIKI](https://github.com/tonyo-BZH/Lunaison/wiki) pour plus de détails.
 
 ***
 
 ## Captures d'écran
 
-<img src="[https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/captures/clair.jpg](https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/captures/capture_1.png)" alt="capture" width="300"> <img src="[https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/captures/sombre.jpg](https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/captures/capture_2.png)" alt="capture" width="300"> <img src="[https://github.com/tonyo-BZH/EXIFiles/blob/main/ressources/captures/g%C3%A9olocalisation.jpg](https://github.com/tonyo-BZH/Lunaison/blob/main/ressources/captures/capture_3.png)" alt="capture" width="300"> 
+<img src="https://github.com/tonyo-BZH/Lunatide/blob/main/ressources/captures/capture_1.png" alt="capture" width="300"> <img src="https://github.com/tonyo-BZH/Lunatide/blob/main/ressources/captures/capture_2.png" alt="capture" width="300"> <img src="https://github.com/tonyo-BZH/Lunatide/blob/main/ressources/captures/capture_3.png" alt="capture" width="300"> 
 
 ***
 
